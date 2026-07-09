@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(layout='wide')
 
-df=pd.read_csv('startup cleaned.csv')
+df=pd.read_csv('startup_cleaned.csv')
 #  st.dataframe(df) if you want you can display it
 df['date']=pd.to_datetime(df['date'],format='mixed',dayfirst=True) # investor analysis
 df['year']=df['date'].dt.year # overall analysis
